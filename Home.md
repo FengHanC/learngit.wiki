@@ -34,7 +34,7 @@ git学习指南（笔记）
 > * 这时就可以正常push了，注意：git add/git commit是不能省的
 
 ### 版本回退
-* `git log` 查看提交日志（查看日志id）
+* `git log` 查看提交日志（查看日志id）按q退出查看
 * `git reset --hard id` 日志id（取一小段6-8个左右，git会自动补全）
 
 
