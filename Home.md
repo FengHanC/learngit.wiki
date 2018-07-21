@@ -27,7 +27,7 @@ git学习指南（笔记）
 1. * **链接远程仓库`git remote add origin git@github.com:FengHanC/learngit.git`** 
    * _（仓库链接格式：git@github.com:用户名/仓库名.git）_
 2. * **在GitHub上创建并克隆仓库`git clone git@github.com:FengHanC/learngit.git`**
-   * _（格式同上）这时本地就会有一个仓库了（cd：指定仓库存放位置）_
+   * _（格式同上）这时本地就会有一个仓库了_
 
 > ### 远程仓库修改会影响本地的提交
 > * 这时就需要用到git pull（推送）来同步本地仓库
