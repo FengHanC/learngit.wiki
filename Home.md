@@ -45,6 +45,7 @@ git学习指南（笔记）
 2. 新建分支 git branch dev （dev分支名）
 3. 切换分支 git checkout dev/master (切换的分支名)
 4. 合并分支 git merge dev （切换回主分支操作）
+5. 删除分支 git branch -d dev (dev要删除的分支)
 
 ***
 
