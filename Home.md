@@ -20,7 +20,7 @@ git学习指南（笔记）
 * -m '注释不能有空格'
 ***
 
-* git push -u origin master 这是提交到远程仓库操作
+* git push -u origin master 这是提交到远程仓库操作（后面接的是分支名，这里使用主分支）
 * git diff 查看文件修改信息
 
 # 链接远程仓库的两种方法
