@@ -36,6 +36,19 @@ git学习指南（笔记）
 * `git log` 查看提交日志（查看日志id）
 * `git reset --hard id` 日志id（取一小段6-8个左右，git会自动补全）
 
+
+***
+
+# 分支处理
+1. 查看分支 git branch
+2. 新建分支 git branch dev （dev分支名）
+3. 切换分支 git checkout dev/master (切换的分支名)
+4. 合并分支 git merge dev （切换回主分支操作）
+
+***
+
+
 # 本地对仓库文件的修改(删除)会出现上传错误问题
   * 目前解决方法是删除.git文件夹里的.COMMIT_EDITMSG.swp文件即可重新上传
   * 也可以直接在运行"git rm .git/.COMMIT_EDITMSG.swp"
+***
